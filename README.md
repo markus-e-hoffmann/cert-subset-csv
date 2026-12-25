@@ -1,0 +1,1 @@
+Parses nginx hostnames from git diff stdin, probes TLS expiry dates next to font subset headers, and prints sorted CSV rows while honoring NO_COLOR.
