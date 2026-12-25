@@ -1,0 +1,7 @@
+# local ignores - markus-e-hoffmann
+.env.local
+Thumbs.db
+.env.*.local
+.direnv/
+*.log
+.DS_Store
